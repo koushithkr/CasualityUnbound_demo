@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hackpad 3D viewer</title>
+<meta name="claude:search" content="An interactive 3D model of a 15-key macropad called Hackpad. Press its keys, turn and click the rotary knob, watch the small OLED screen animate, and lift the top plate to see inside.">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header><h1>Hackpad</h1><span id="log" aria-live="polite">Press a key or turn the knob</span></header>
+<div id="view"></div>
+<footer><button id="l">◀ Turn left</button><button id="p">Press knob</button><button id="r">Turn right ▶</button>
+<select id="part" aria-label="Find a component"><option value="">All components</option></select>
+<label>Open case <input id="x" type="range" min="0" max="40" value="0"></label>
+<span>Drag the knob sideways or scroll over it. Drag elsewhere to rotate. Click a part for its name. Keys 1–5, Q–T, A–G also work.</span><label><input id="ck" type="checkbox" checked> Keycaps</label><label><input id="cp" type="checkbox" checked> Plate</label><label><input id="ct" type="checkbox" checked> Tray</label><button id="back">Flip board</button></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="assets.js"></script>
+<script src="app.js"></script>
+</body></html>
